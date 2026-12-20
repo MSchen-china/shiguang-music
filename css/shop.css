@@ -1,0 +1,54 @@
+/* 音乐商城样式：沿用第八章购物车作业的选择器与表格布局 */
+.shop-content { width: 990px; max-width: 100%; margin: auto; }
+.t-head > h4 { line-height: 40px; font-size: 18px; border-bottom: 2px solid var(--brand); display: inline-block; color: var(--brand); }
+.sct { font-size: 12px; width: 100%; }
+.cart-wrap { overflow-x: auto; }
+.sct > .thead { border: 1px solid var(--line); background-color: var(--surface-2); width: 990px; margin-bottom: 10px; }
+.sct > .thead > div { display: table-cell; padding: 10px; }
+.sct > .thead > div:nth-child(1) { width: 30px; text-align: center; }
+.sct > .thead > div:nth-child(2) { width: 100px; }
+.sct > .thead > div:nth-child(3) { width: 390px; }
+.sct > .thead > div:nth-child(4) { width: 170px; text-align: right; }
+.sct > .thead > div:nth-child(5) { width: 100px; text-align: center; }
+.sct > .thead > div:nth-child(6) { width: 100px; text-align: center; }
+.sct > .thead > div:nth-child(7) { width: 100px; }
+.sct > #listBox { border-top: 2px solid var(--brand); min-height: 80px; }
+.sct .item { border: 1px solid var(--line); background: var(--surface); }
+.sct .item > div { display: table-cell; padding: 15px 10px; vertical-align: middle; }
+.sct .item > div:nth-child(1) { width: 30px; }
+.sct .item > div:nth-child(2) { width: 100px; }
+.sct .item > div:nth-child(3) { width: 390px; }
+.sct .item > div:nth-child(4) { width: 170px; text-align: right; }
+.sct .item > div:nth-child(5) { width: 100px; text-align: center; }
+.sct .item > div:nth-child(6) { width: 100px; font-weight: 700; text-align: center; color: var(--brand); }
+.sct .item > div:nth-child(7) { width: 100px; }
+.sct .item img { width: 80px; height: 80px; object-fit: cover; border-radius: 8px; }
+.sct > .countBox { border: 1px solid var(--line); background: var(--surface); width: 990px; margin: 10px 0; }
+.sct > .countBox > div { display: table-cell; padding: 10px; vertical-align: middle; }
+.sct > .countBox > div:nth-child(1) { width: 30px; text-align: center; }
+.sct > .countBox > div:nth-child(2) { width: 200px; }
+.sct > .countBox > div:nth-child(3) { width: 660px; text-align: right; color: var(--brand); font-size: 1.15em; font-weight: 700; }
+.sct > .countBox > div:nth-child(4) { width: 100px; text-align: center; background: var(--brand); color: white; font-size: 1.3em; font-weight: 700; cursor: pointer; }
+.sct > .countBox .gray { color: var(--muted); font-size: 1em; font-weight: 400; }
+.sct input[type="number"] { width: 55px; text-align: center; background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: 4px; padding: 4px; }
+.selectAll { position: relative; top: 2px; }
+#delcheck, .del { color: var(--brand); }
+#selectedTip, #discountTip { display: block; margin-top: 5px; font-size: 12px; font-weight: 400; }
+#selectedTip { color: var(--brand); }
+#discountTip { color: #d06b32; }
+.discount-rules { margin: 18px 0 25px; padding: 16px 20px; border-left: 4px solid var(--accent); background: var(--surface-2); color: var(--muted); font-size: 13px; }
+.p-head { width: 990px; max-width: 100%; margin: 35px auto 0; }
+.p-head > h5 { color: var(--brand); display: inline-block; border-bottom: 2px solid var(--brand); line-height: 30px; font-size: 18px; }
+.productsBox { display: flex; width: 990px; max-width: 100%; margin: 20px auto; gap: 14px; }
+.product { flex: 1; padding: 15px; font-size: 12px; text-align: center; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.product > * { margin-bottom: 10px; }
+.product > img { width: 120px; height: 120px; object-fit: cover; margin-inline: auto; border-radius: 12px; }
+.product > p { text-align: left; height: 42px; overflow: hidden; }
+.product > div { color: var(--brand); font-weight: 700; }
+.product > button { padding: 7px 13px; background-color: transparent; color: var(--ink); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
+.product > button:hover { background-color: var(--brand); color: white; }
+.shop-tip { color: var(--muted); font-size: 12px; margin-top: 12px; }
+@media (max-width: 760px) {
+    .productsBox { display: grid; grid-template-columns: repeat(2, 1fr); }
+    .product > img { width: 100px; height: 100px; }
+}
