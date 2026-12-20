@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="拾光音乐特效展馆：集中展示20类不同网页交互，以及Web Audio网页钢琴。">
+    <title>拾光音乐 · 特效展馆</title><link rel="icon" href="images/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="effects">
+<div id="scrollProgress"></div>
+<aside class="sidebar" id="mySidebar" aria-label="侧边导航"><div class="sidebar-inner">
+    <a class="closebtn" id="menuClose" role="button" tabindex="0">×</a><div class="sidebar-brand"><strong>拾光音乐</strong><small>SHIGUANG MUSIC</small></div>
+    <a class="side-link" href="index.html"><span>首页</span><span>01</span></a><a class="side-link" href="music.html"><span>音乐馆</span><span>02</span></a><a class="side-link" href="shop.html"><span>音乐商城</span><span>03</span></a><a class="side-link" href="playlists.html"><span>我的歌单</span><span>04</span></a><a class="side-link" href="effects.html"><span>特效展馆</span><span>05</span></a><a class="side-link" href="login.html"><span>登录注册</span><span>06</span></a><a class="side-link" href="https://music.163.com/" target="_blank" rel="noopener"><span>网易云音乐</span><span>↗</span></a><p class="sidebar-note" id="sideUser">当前状态：游客浏览</p>
+</div></aside><div class="overlay" id="sideOverlay"></div>
+<div class="page-content" id="mainContent">
+<nav class="navbar" aria-label="主导航"><div class="container nav-inner">
+    <button class="icon-btn menu-btn" id="menuOpen">☰</button><a class="logo" href="index.html"><img src="images/logo.svg" alt="拾光音乐标志"><span class="logo-text"><strong>拾光音乐</strong><small>SHIGUANG MUSIC</small></span></a>
+    <div class="nav-links"><a href="index.html" data-nav="home">首页</a><a href="music.html" data-nav="music">音乐馆</a><a href="shop.html" data-nav="shop">音乐商城</a><a href="playlists.html" data-nav="playlists">我的歌单</a><a href="effects.html" data-nav="effects">特效展馆</a></div>
+    <div class="nav-actions"><a class="user-entry" href="login.html">登录 / 注册</a><button class="icon-btn" id="themeToggle">☾</button></div>
+</div></nav>
+<main>
+    <header class="page-hero"><div class="container"><p class="breadcrumb"><a href="index.html">首页</a> / 特效展馆</p><h1 class="serif">Interaction Gallery</h1><p>20类不同特效集中验收，另附Web Audio网页钢琴。每一项都在真实页面中运行，而不是静态截图。</p></div></header>
+    <section class="section container">
+        <div class="effect-grid">
+            <article class="effect-card reveal"><span class="effect-number">01</span><h3>PSD图片轮播</h3><p>首页三屏自动轮播，支持指示点、左右箭头、悬停暂停和手机滑动。</p></article>
+            <article class="effect-card reveal"><span class="effect-number">02</span><h3>打字机文案</h3><p>首页副标题逐字输入、停顿、删除并循环切换三组文案。</p></article>
+            <article class="effect-card reveal"><span class="effect-number">03</span><h3>深浅主题切换</h3><p>右上角月亮按钮切换全站主题，localStorage记忆选择。</p></article>
+            <article class="effect-card reveal"><span class="effect-number">04</span><h3>侧边抽屉导航</h3><p>窄屏点击菜单展开，含遮罩、内容偏移、关闭按钮和Esc关闭。</p></article>
+            <article class="effect-card reveal"><span class="effect-number">05</span><h3>顶部滚动进度条</h3><p>根据页面滚动比例实时改变顶部细条宽度。</p></article>
+            <article class="effect-card reveal"><span class="effect-number">06</span><h3>返回顶部进度环</h3><p>滚动后出现，圆环显示阅读进度，点击平滑回到顶部。</p></article>
+            <article class="effect-card reveal"><span class="effect-number">07</span><h3>滚动渐显动画</h3><p>卡片与标题进入视口后分批上浮渐显，支持减少动态效果设置。</p></article>
+            <article class="effect-card reveal"><span class="effect-number">08</span><h3>图片懒加载</h3><p>封面进入可视区域附近后才替换真实图片，减少首次加载量。</p></article>
+            <article class="effect-card reveal"><span class="effect-number">09</span><h3>数字滚动统计</h3><p>首页页面数、音频数和特效数进入视口后递增到目标值。</p></article>
+            <article class="effect-card reveal"><span class="effect-number">10</span><h3>卡片3D倾斜</h3><p>推荐歌曲卡片响应指针位置产生轻微透视倾斜。</p></article>
+            <article class="effect-card reveal"><span class="effect-number">11</span><h3>鼠标追光与音符</h3><p>首页背景光源跟随指针，音符光标在首屏区域内跟随移动。</p></article>
+            <article class="effect-card reveal"><span class="effect-number">12</span><h3>搜索筛选与排序</h3><p>音乐馆支持关键词、分类、收藏筛选及时长和歌名排序。</p></article>
+            <article class="effect-card reveal"><span class="effect-number">13</span><h3>完整播放器与频谱</h3><p>播放暂停、上下曲、拖动进度、音量、倍速、循环、快捷键和动态频谱。</p></article>
+            <article class="effect-card reveal"><span class="effect-number">14</span><h3>收藏持久化</h3><p>心形按钮即时切换，收藏记录与音乐馆、歌单页同步保存。</p></article>
+            <article class="effect-card reveal"><span class="effect-number">15</span><h3>手风琴展开收缩</h3><p>歌单页点击标题平滑展开曲目，再次点击即可收起。</p></article>
+            <article class="effect-card reveal"><span class="effect-number">16</span><h3>自建与删除歌单</h3><p>本地验证表单、创建歌单、删除歌单，刷新后数据仍保留。</p></article>
+            <article class="effect-card reveal"><span class="effect-number">17</span><h3>Toast与模态框组件</h3><p>包含自动消失通知、歌曲详情、PSD图片预览、背景锁定和Esc关闭。</p></article>
+            <article class="effect-card reveal"><span class="effect-number">18</span><h3>登录注册与表单验证</h3><p>本地注册、重复账号检测、登录会话、记住账号、密码显隐和强度提示。</p></article>
+            <article class="effect-card reveal"><span class="effect-number">19</span><h3>专辑购物车</h3><p>沿用第八章代码，实现添加去重、数量小计、单选全选、删除与合计。</p></article>
+            <article class="effect-card reveal"><span class="effect-number">20</span><h3>购物满减优惠</h3><p>满100减10、满500减50、满2000减200，勾选和改数量后自动重算。</p></article>
+        </div>
+        <div class="demo-row reveal"><button class="btn" data-demo-toast>演示Toast通知</button><button class="btn btn-secondary" data-demo-modal>演示模态框</button><a class="btn btn-secondary" href="login.html">演示登录注册</a><a class="btn btn-secondary" href="shop.html">演示购物车与优惠</a></div>
+    </section>
+    <section class="section-sm container">
+        <div class="piano-lab reveal">
+            <div><span class="eyebrow">Bonus · Web Audio API</span><h2 class="section-title serif">网页钢琴</h2><p>额外功能，不计入上面的20类。点击琴键或按电脑键盘 A、S、D、F、G、H、J，浏览器会实时合成 C4—B4 七个音。</p><p style="margin-top:16px">当前音符：<strong id="noteDisplay">尚未演奏</strong></p></div>
+            <div class="piano" id="piano" aria-label="可演奏钢琴键盘">
+                <button class="piano-key" data-freq="261.63" data-note="C4 · Do">C<br><small>A</small></button><button class="piano-key" data-freq="293.66" data-note="D4 · Re">D<br><small>S</small></button><button class="piano-key" data-freq="329.63" data-note="E4 · Mi">E<br><small>D</small></button><button class="piano-key" data-freq="349.23" data-note="F4 · Fa">F<br><small>F</small></button><button class="piano-key" data-freq="392.00" data-note="G4 · Sol">G<br><small>G</small></button><button class="piano-key" data-freq="440.00" data-note="A4 · La">A<br><small>H</small></button><button class="piano-key" data-freq="493.88" data-note="B4 · Si">B<br><small>J</small></button>
+            </div>
+        </div>
+    </section>
+</main>
+<footer><div class="container footer-inner"><span>拾光音乐 · 特效展馆 · 原生HTML / CSS / JavaScript</span><div class="footer-links"><a href="music.html">音乐馆</a><a href="playlists.html">我的歌单</a><a href="index.html">返回首页</a></div></div></footer>
+</div><button id="backTop" title="返回顶部"></button>
+<script src="js/data.js"></script><script src="js/main.js"></script><script src="js/auth.js"></script>
+</body></html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="拾光音乐——基于原创PSD视觉设计的多页面音乐网站，提供本地试听、收藏、歌单与登录注册演示。">
+    <title>拾光音乐 · 首页</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<a class="skip-link" href="#main">跳到主要内容</a>
+<div id="scrollProgress"></div>
+
+<aside class="sidebar" id="mySidebar" aria-label="侧边导航">
+    <div class="sidebar-inner">
+        <a class="closebtn" id="menuClose" role="button" tabindex="0" aria-label="关闭侧边栏">×</a>
+        <div class="sidebar-brand"><strong>拾光音乐</strong><small>SHIGUANG MUSIC</small></div>
+        <a class="side-link" href="index.html"><span>首页</span><span>01</span></a>
+        <a class="side-link" href="music.html"><span>音乐馆</span><span>02</span></a>
+        <a class="side-link" href="shop.html"><span>音乐商城</span><span>03</span></a>
+        <a class="side-link" href="playlists.html"><span>我的歌单</span><span>04</span></a>
+        <a class="side-link" href="effects.html"><span>特效展馆</span><span>05</span></a>
+        <a class="side-link" href="login.html"><span>登录注册</span><span>06</span></a>
+        <a class="side-link" href="https://music.163.com/" target="_blank" rel="noopener"><span>网易云音乐</span><span>↗</span></a>
+        <p class="sidebar-note" id="sideUser">当前状态：游客浏览</p>
+    </div>
+</aside>
+<div class="overlay" id="sideOverlay"></div>
+
+<div class="page-content" id="mainContent">
+<nav class="navbar" aria-label="主导航">
+    <div class="container nav-inner">
+        <button class="icon-btn menu-btn" id="menuOpen" aria-label="打开侧边栏">☰</button>
+        <a class="logo" href="index.html"><img src="images/logo.svg" alt="拾光音乐标志"><span class="logo-text"><strong>拾光音乐</strong><small>SHIGUANG MUSIC</small></span></a>
+        <div class="nav-links">
+            <a href="index.html" data-nav="home">首页</a>
+            <a href="music.html" data-nav="music">音乐馆</a>
+            <a href="shop.html" data-nav="shop">音乐商城</a>
+            <a href="playlists.html" data-nav="playlists">我的歌单</a>
+            <a href="effects.html" data-nav="effects">特效展馆</a>
+        </div>
+        <div class="nav-actions">
+            <a class="user-entry" href="login.html">登录 / 注册</a>
+            <button class="icon-btn" id="themeToggle" aria-label="切换深浅色模式">☾</button>
+        </div>
+    </div>
+</nav>
+
+<main id="main">
+    <section class="hero" id="heroSlider" aria-label="PSD设计轮播">
+        <div class="container hero-grid">
+            <div class="hero-copy">
+                <p class="hero-kicker">THE CLASSIC · ONLINE COLLECTION</p>
+                <h1 class="serif">THE CLASSIC<span>让旋律，留住时光</span></h1>
+                <p class="hero-desc">以期末PSD原稿为视觉起点，将萨克斯、木吉他和小提琴三屏设计改造成可交互的音乐网站。无需联网，也能试听、收藏与创建自己的歌单。</p>
+                <p class="type-line"><span id="typewriter"></span></p>
+                <div class="hero-actions">
+                    <a class="btn" href="music.html"><span>进入音乐馆</span><span>→</span></a>
+                    <a class="btn btn-secondary" href="https://music.163.com/" target="_blank" rel="noopener"><span>网易云网页版</span><span>↗</span></a>
+                    <a class="btn btn-secondary" href="orpheus://" title="如已安装网易云音乐客户端，浏览器会询问是否打开"><span>尝试打开客户端</span></a>
+                </div>
+    
+                <div class="slider-controls">
+                    <button class="slider-arrow" id="heroPrev" aria-label="上一张">←</button>
+                    <div class="dots" id="heroDots"></div>
+                    <button class="slider-arrow" id="heroNext" aria-label="下一张">→</button>
+                </div>
+            </div>
+            <div class="hero-stage">
+                <div class="phone-slide active">
+                    <div class="phone-frame"><img src="images/panel-sax.webp" alt="PSD首页萨克斯夕阳界面"></div>
+                    <div class="slide-caption"><strong>夕阳独奏</strong><small>DISCOVER MUSIC</small></div>
+                </div>
+                <div class="phone-slide">
+                    <div class="phone-frame"><img src="images/panel-guitar.webp" alt="PSD首页木吉他侧边栏界面"></div>
+                    <div class="slide-caption"><strong>木吉他日记</strong><small>GUITAR TUNES</small></div>
+                </div>
+                <div class="phone-slide">
+                    <div class="phone-frame"><img src="images/panel-violin.webp" alt="PSD首页古典小提琴界面"></div>
+                    <div class="slide-caption"><strong>古典小提琴</strong><small>CLASSIC TRACKS</small></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- <section class="stats" aria-label="网站数据">
+        <div class="stat"><strong class="serif" data-count="6">0</strong><span>完整页面</span></div>
+        <div class="stat"><strong class="serif" data-count="8">0</strong><span>本地原创试听</span></div>
+        <div class="stat"><strong class="serif" data-count="20">0</strong><span>不同交互特效</span></div>
+        <div class="stat"><strong class="serif" data-count="100">0</strong><span>相对路径 %</span></div>
+    </section> -->
+
+    <section class="section container">
+        <div class="section-head reveal">
+            <div><span class="eyebrow">Editor's Selection</span><h2 class="section-title serif">今日推荐</h2><p class="section-desc">点击播放按钮即可打开底部播放器，支持进度拖动、音量、倍速、循环与键盘切歌。</p></div>
+            <a class="btn btn-secondary" href="music.html">查看全部 8 首 →</a>
+        </div>
+        <div class="track-grid" id="featuredTracks"></div>
+    </section>
+
+    <section class="section psd-showcase">
+        <div class="container">
+            <div class="section-head reveal">
+                <div><span class="eyebrow">Original PSD Design</span><h2 class="section-title serif">从设计稿到真实网页</h2></div>
+            </div>
+            <div class="psd-panels">
+                <button class="psd-panel reveal" data-image-preview="images/panel-sax.webp" data-title="PSD设计一：夕阳独奏"><img src="images/placeholder.svg" data-src="images/panel-sax.webp" alt="夕阳独奏PSD设计"><span>01 · 首页引导</span></button>
+                <button class="psd-panel reveal reveal-delay-1" data-image-preview="images/panel-guitar.webp" data-title="PSD设计二：侧边导航"><img src="images/placeholder.svg" data-src="images/panel-guitar.webp" alt="木吉他PSD设计"><span>02 · 侧边导航</span></button>
+                <button class="psd-panel reveal reveal-delay-2" data-image-preview="images/panel-violin.webp" data-title="PSD设计三：古典曲目"><img src="images/placeholder.svg" data-src="images/panel-violin.webp" alt="小提琴PSD设计"><span>03 · 曲目展示</span></button>
+            </div>
+        </div>
+    </section>
+
+    <section class="section container">
+        <div class="section-head reveal">
+            <div><span class="eyebrow">Interaction Gallery</span><h2 class="section-title serif">不止于静态展示</h2></div>
+            <a class="btn" href="effects.html">进入特效展馆 →</a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container footer-inner">
+        <div class="footer-links"><a href="effects.html">特效清单</a><a href="login.html">登录注册</a><a href="https://music.163.com/" target="_blank" rel="noopener">网易云音乐 ↗</a></div>
+    </div>
+</footer>
+</div>
+<button id="backTop" title="返回顶部" aria-label="返回顶部"></button>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

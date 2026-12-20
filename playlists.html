@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="拾光音乐歌单页：手风琴曲目列表、我的收藏与本地自建歌单。">
+    <title>拾光音乐 · 我的歌单</title><link rel="icon" href="images/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="playlists">
+<div id="scrollProgress"></div>
+<aside class="sidebar" id="mySidebar" aria-label="侧边导航"><div class="sidebar-inner">
+    <a class="closebtn" id="menuClose" role="button" tabindex="0">×</a><div class="sidebar-brand"><strong>拾光音乐</strong><small>SHIGUANG MUSIC</small></div>
+    <a class="side-link" href="index.html"><span>首页</span><span>01</span></a><a class="side-link" href="music.html"><span>音乐馆</span><span>02</span></a><a class="side-link" href="shop.html"><span>音乐商城</span><span>03</span></a><a class="side-link" href="playlists.html"><span>我的歌单</span><span>04</span></a><a class="side-link" href="effects.html"><span>特效展馆</span><span>05</span></a><a class="side-link" href="login.html"><span>登录注册</span><span>06</span></a><a class="side-link" href="https://music.163.com/" target="_blank" rel="noopener"><span>网易云音乐</span><span>↗</span></a><p class="sidebar-note" id="sideUser">当前状态：游客浏览</p>
+</div></aside><div class="overlay" id="sideOverlay"></div>
+<div class="page-content" id="mainContent">
+<nav class="navbar" aria-label="主导航"><div class="container nav-inner">
+    <button class="icon-btn menu-btn" id="menuOpen">☰</button><a class="logo" href="index.html"><img src="images/logo.svg" alt="拾光音乐标志"><span class="logo-text"><strong>拾光音乐</strong><small>SHIGUANG MUSIC</small></span></a>
+    <div class="nav-links"><a href="index.html" data-nav="home">首页</a><a href="music.html" data-nav="music">音乐馆</a><a href="shop.html" data-nav="shop">音乐商城</a><a href="playlists.html" data-nav="playlists">我的歌单</a><a href="effects.html" data-nav="effects">特效展馆</a></div>
+    <div class="nav-actions"><a class="user-entry" href="login.html">登录 / 注册</a><button class="icon-btn" id="themeToggle">☾</button></div>
+</div></nav>
+<main>
+    <header class="page-hero"><div class="container"><p class="breadcrumb"><a href="index.html">首页</a> / 我的歌单</p><h1 class="serif">My Playlists</h1><p>展开一份歌单，收藏一段心情。自建歌单和收藏记录都会保存在本机，下次打开仍能看见。</p></div></header>
+    <section class="section container">
+        <div class="playlist-layout">
+            <div>
+                <div class="section-head reveal"><div><span class="eyebrow">Curated Playlists</span><h2 class="section-title serif">精选歌单</h2></div></div>
+                <div class="accordion reveal">
+                    <div class="accordion-item open">
+                        <button class="accordion-head" aria-expanded="true"><span><strong>琴房里的古典下午</strong><small>3首 · 古典与弦乐</small></span><span class="accordion-icon">+</span></button>
+                        <div class="accordion-body" style="max-height:500px"><div class="accordion-content"><p>从明亮练习曲到舒展慢板，适合安静阅读。</p>
+                            <div class="mini-track"><img src="images/cover-morning-etude.svg" alt=""><span class="track-name">晨光练习曲</span><button data-play="0">▶</button></div>
+                            <div class="mini-track"><img src="images/cover-cloud-violin.svg" alt=""><span class="track-name">云端小提琴</span><button data-play="1">▶</button></div>
+                            <div class="mini-track"><img src="images/cover-evening-prelude.svg" alt=""><span class="track-name">晚风序曲</span><button data-play="6">▶</button></div>
+                        </div></div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-head" aria-expanded="false"><span><strong>学习时的轻音乐</strong><small>3首 · 专注与放松</small></span><span class="accordion-icon">+</span></button>
+                        <div class="accordion-body"><div class="accordion-content"><p>节奏更平缓，适合当作课程设计的背景音乐。</p>
+                            <div class="mini-track"><img src="images/cover-guitar-diary.svg" alt=""><span class="track-name">木吉他日记</span><button data-play="2">▶</button></div>
+                            <div class="mini-track"><img src="images/cover-after-rain.svg" alt=""><span class="track-name">雨后钢琴</span><button data-play="3">▶</button></div>
+                            <div class="mini-track"><img src="images/cover-starlight-adagio.svg" alt=""><span class="track-name">星河慢板</span><button data-play="5">▶</button></div>
+                        </div></div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-head" aria-expanded="false"><span><strong>我的收藏</strong><small>与音乐馆心形按钮同步</small></span><span class="accordion-icon">+</span></button>
+                        <div class="accordion-body"><div class="accordion-content" id="favoriteList"></div></div>
+                    </div>
+                </div>
+            </div>
+            <aside class="form-card reveal reveal-delay-1">
+                <span class="eyebrow">Local Storage</span><h2>创建我的歌单</h2>
+                <form id="playlistForm" novalidate>
+                    <div class="form-group"><label for="playlistName">歌单名称：</label><input id="playlistName" type="text" maxlength="20" placeholder="例如：晚自习循环"><span class="error-text" id="playlistError"></span></div>
+                    <div class="form-group"><label for="playlistDesc">歌单简介：</label><textarea id="playlistDesc" maxlength="100" placeholder="写一句这份歌单适合的场景"></textarea></div>
+                    <button class="btn" type="submit">创建歌单</button>
+                </form>
+                <div class="custom-playlist"><h3>已创建的歌单</h3><div id="customPlaylists"></div></div>
+            </aside>
+        </div>
+    </section>
+</main>
+<footer><div class="container footer-inner"><div class="footer-links"><a href="music.html">音乐馆</a><a href="effects.html">特效展馆</a><a href="index.html">返回首页</a></div></div></footer>
+</div><button id="backTop" title="返回顶部"></button>
+<script src="js/data.js"></script><script src="js/main.js"></script><script src="js/auth.js"></script>
+</body></html>
